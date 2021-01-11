@@ -1,8 +1,30 @@
 # What is this for?
-In this Wiki we give a list overview of the musical performance features that MPM already implements as well as features that have been proposed or came up in discussions. We hope that this list grow further, inspire fruitful discussions and contributions to the MPM schema definition.
+In this Wiki we give an overview of the musical performance features that MPM already implements as well as features that have been proposed or came up in discussions. We hope that this list grows further, inspiring fruitful discussions, research activities and contributions to the MPM schema definition.
 
 # Features that MPM does not yet implement
-...
+- Sound
+    - description of instrument specifics and how they are applied by the performer
+    - description of the sound synthesis method and parameter modulations during performance
+    - timbre (high-level descriptors)
+- Express and simulate the interplay of successive articulations (may be part of articulation definitions)
+- Interplay/communication of musicians in an ensemble; simulate musicians reacting on each other; this involves:
+    - spacial ensemble setup,
+    - room acoustics,
+    - mutual visibility and audibility,
+    - role of individual musicians (conductor, first violinist etc.),
+    - experience (amateur vs. professional), ...
+- Playing techniques (e.g., fingering, bowing, use of mutes ...)
+- Tuning/intonation
+    - tuning system,
+    - successive note interplay,
+    - pitch drift in choir singing
+- Spacial ensemble setup
+- Room acoustics
+- Ornamentation, i.e. intentional alterations of the notes being played
+- Errors, i.e. unintentional alterations of the notes being played
+- Aestetic agenda
+    - describing the high-level conception of a specific performance,
+    - describing a more general high-level conception, i.e. a mapping of musical context to choice of performance features; might ultimately lead to a "raw performance" generator
 
 # Features than are already implemented in MPM
 - Timing
