@@ -30,7 +30,7 @@ In this Wiki we give an overview of the musical performance features that MPM al
     - mutual visibility and audibility,
     - role of individual musicians (conductor, first violinist etc.),
     - experience (amateur vs. professional), ...
-- Playing techniques (e.g., fingering, bowing, use of mutes ...)
+- Playing techniques (e.g., fingering, pedaling, bowing, use of mutes ...)
 - Tuning/intonation
     - tuning system,
     - successive note interplay,
