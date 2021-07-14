@@ -38,6 +38,7 @@ In this Wiki we give an overview of the musical performance features that MPM al
 - Spacial ensemble setup
 - Room acoustics
 - Ornamentation, i.e. intentional alterations of the notes being played
+- Vibrato
 - Errors, i.e. unintentional alterations of the notes being played
 - Aestetic agenda
     - describing the high-level conception of a specific performance,
