@@ -33,4 +33,4 @@ MPM maps are applied to MSM maps in this sequence:
     15. **Tuning Imprecision** &rarr; local `score`; modifies `@tuning.offset`
 6. **Cleanup** removes `@milliseconds.date` from all elements in the Cleanup List.
 
-The output is an enriched MSM instance that can be exported to expressive MIDI.
+The output is an altered and enriched MSM instance that can be exported to expressive MIDI.
