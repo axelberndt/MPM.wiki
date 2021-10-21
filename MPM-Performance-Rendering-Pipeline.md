@@ -1,5 +1,3 @@
-# MPM Performance Rendering Pipeline
-
 As implemented in the official MPM API as part of [meico](https://github.com/cemfi/meico), method [`meico.mpm.elements.Performance.perform()`](https://github.com/cemfi/meico/blob/fe38b9fb021646b3a1da2b86715c3c93ae08b099/src/meico/mpm/elements/Performance.java).
 
 ## Definitions
