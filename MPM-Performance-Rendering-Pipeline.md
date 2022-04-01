@@ -13,7 +13,7 @@ During performance rendering, transformations are applied to MSM maps in the fol
 | Sequence | MPM Feature               | Effect |
 |----------|---------------------------|--------|
 | 1        | Temporary Attributes      | the values of `@date`, `@date.end` and `@duration` are copied into newly added `@date.perf`, `@date.end.perf` and `@duration.perf`, so the original remains unaltered |
-| 2        | Global Ornamentation      | adds or edits modifier attributes `@ornament.dynamics`, `@ornament.date.offset`/`@ornament.milliseconds.date.offset`, `@ornament.duration`/`@ornament.milliseconds.duration`, `@ornament.noteoff.shift` for all affected MSM `note`elements |
+| 2        | Global Ornamentation      | adds or edits modifier attributes `@ornament.dynamics`, `@ornament.date.offset`/`@ornament.milliseconds.date.offset`, `@ornament.duration`/`@ornament.milliseconds.duration`, `@ornament.noteoff.shift` for all affected MSM `note` elements |
 | 3        | Global Rubato             | all global MSM maps; modifies `@date.perf` |
 | 4        | Global Tempo              | all global MSM maps; adds `@milliseconds.date` and `@milliseconds.date.end` to each element in the map |
 | 5        | Global Asynchrony         | global `pedalMap`; modifies `@milliseconds.date` and `@milliseconds.date.end` |
@@ -24,7 +24,7 @@ During performance rendering, transformations are applied to MSM maps in the fol
 | 7.3      | Metrical Accentuation     | local `score`; modifies `@velocity` of the `note` elements |
 | 7.4      | Articulation (excluding milliseconds modifiers) | local `score`; adds or modifies `@date.perf`, `@duration.perf`, `@velocity`, `@detuneCents`, `@detuneHz` |
 | 7.5      | Rubato                    | all local MSM maps modifies `@date.perf` |
-| 7.6      | Ornamentation             | adds or edits modifier attributes `@ornament.dynamics`, `@ornament.date.offset`/`@ornament.milliseconds.date.offset`, `@ornament.duration`/`@ornament.milliseconds.duration`, `@ornament.noteoff.shift` for all affected MSM `note`elements; renders all non-milliseconds modifiers into performance attributes `@velocity`, `@date.perf`, `@date.end.perf` and `@duration.perf` |
+| 7.6      | Ornamentation             | adds or edits modifier attributes `@ornament.dynamics`, `@ornament.date.offset`/`@ornament.milliseconds.date.offset`, `@ornament.duration`/`@ornament.milliseconds.duration`, `@ornament.noteoff.shift` for all affected MSM `note` elements; renders all non-milliseconds modifiers into performance attributes `@velocity`, `@date.perf`, `@date.end.perf` and `@duration.perf` |
 | 7.7      | Tempo                     | all local MSM maps; adds `@milliseconds.date` and `@milliseconds.date.end` to each element in the map |
 | 7.8      | Asynchrony                | local `pedalMap`; modifies `@milliseconds.date` and `@milliseconds.date.end` |
 | 7.9      | Timing Imprecision        | local `pedalMap`; modifies `@milliseconds.date` and `@milliseconds.date.end` |
