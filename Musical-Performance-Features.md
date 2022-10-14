@@ -16,6 +16,9 @@ In this Wiki we give an overview of the musical performance features that MPM al
         - single note accentuations, as part of articulation
         - non-systematic/quasi-random dynamics fluctuations
 - Articulation, defined as a list of modifiers that are applied to a particular note's duration, dynamics, timing, tuning
+- Ornamentation
+    - temporal spread of notes that are notated at the same time position (arpeggiated chords)
+    - dynamics gradient to shape the dynamics of an ornament
 - Several randomization models for timing, dynamics, tone duration and tuning
 
 # Features that MPM does not yet implement
@@ -38,7 +41,6 @@ In this Wiki we give an overview of the musical performance features that MPM al
 - Spacial ensemble setup
 - Room acoustics
 - Ornamentation, i.e. intentional alterations of the notes being played
-- Arpeggiation (maybe as part of playing technique or ornamentation)
 - Temporal/agogic metrical accentuation
 - Vibrato
 - Errors, i.e. unintentional alterations of the notes being played
