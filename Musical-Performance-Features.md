@@ -26,6 +26,7 @@ In this Wiki we give an overview of the musical performance features that MPM al
     - description of instrument specifics and how they are applied by the performer
     - description of the sound synthesis method and parameter modulations during performance
     - timbre (high-level descriptors)
+    - pipe organ registrations
 - Express and simulate the interplay of successive articulations (may be part of articulation definitions)
 - Interplay/communication of musicians in an ensemble; simulate musicians reacting on each other; this involves:
     - spacial ensemble setup,
